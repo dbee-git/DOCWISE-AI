@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+data/
+models/*
+!models/synthetic-linear.json
+*.log
+.research-venv/
+!models/real-hashed/
+!models/real-hashed/config.json
+!models/real-hashed/weights.bin
+!models/synthetic-transformer/
+!models/synthetic-transformer/config.json
+!models/synthetic-transformer/weights.npz

@@ -1,0 +1,282 @@
+{
+  "scope": "SROIE annotated transcripts only, not OCR; executed JS reference implementation through GitHub connector",
+  "source": {
+    "repo": "jsdnrs/ICDAR2019-SROIE",
+    "sha": "77c4c11490e3c4179ee22f86611569c71c04b5f9",
+    "blobs": [
+      "a500bedfda808df55e454059dcf76fd6550df48c",
+      "51acd866b34df01de9cad62ef843843f44cbb4f9"
+    ]
+  },
+  "counts": {
+    "train": 477,
+    "validation": 149,
+    "test": 361,
+    "unseen_test": 165
+  },
+  "training_supervision": {
+    "company": 454,
+    "address": 42,
+    "date": 374,
+    "total": 150
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "validation_f1": 0.5288753799392097,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 2,
+      "validation_f1": 0.5177865612648221,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 3,
+      "validation_f1": 0.5500505561172901,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 4,
+      "validation_f1": 0.5593561368209256,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 5,
+      "validation_f1": 0.5528134254689042,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 6,
+      "validation_f1": 0.5267326732673268,
+      "threshold": 0.35
+    },
+    {
+      "epoch": 7,
+      "validation_f1": 0.5397448478900884,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 8,
+      "validation_f1": 0.5436507936507936,
+      "threshold": 0.5
+    }
+  ],
+  "selected_epoch": 4,
+  "threshold": 0.5,
+  "baseline": {
+    "documents": 361,
+    "micro": {
+      "correct": 686,
+      "predicted": 861,
+      "expected": 1444,
+      "exact": 686,
+      "precision": 0.7967479674796748,
+      "recall": 0.47506925207756234,
+      "f1": 0.5952277657266811
+    },
+    "per_field": {
+      "company": {
+        "correct": 215,
+        "predicted": 361,
+        "expected": 361,
+        "exact": 215,
+        "precision": 0.5955678670360111,
+        "recall": 0.5955678670360111,
+        "f1": 0.5955678670360111
+      },
+      "address": {
+        "correct": 0,
+        "predicted": 0,
+        "expected": 361,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "date": {
+        "correct": 303,
+        "predicted": 305,
+        "expected": 361,
+        "exact": 303,
+        "precision": 0.9934426229508196,
+        "recall": 0.8393351800554016,
+        "f1": 0.9099099099099099
+      },
+      "total": {
+        "correct": 168,
+        "predicted": 195,
+        "expected": 361,
+        "exact": 168,
+        "precision": 0.8615384615384616,
+        "recall": 0.46537396121883656,
+        "f1": 0.60431654676259
+      }
+    },
+    "all_fields_exact": 0.0
+  },
+  "model": {
+    "documents": 361,
+    "micro": {
+      "correct": 760,
+      "predicted": 1070,
+      "expected": 1444,
+      "exact": 760,
+      "precision": 0.7102803738317757,
+      "recall": 0.5263157894736842,
+      "f1": 0.6046141607000796
+    },
+    "per_field": {
+      "company": {
+        "correct": 281,
+        "predicted": 330,
+        "expected": 361,
+        "exact": 281,
+        "precision": 0.8515151515151516,
+        "recall": 0.778393351800554,
+        "f1": 0.8133140376266281
+      },
+      "address": {
+        "correct": 3,
+        "predicted": 221,
+        "expected": 361,
+        "exact": 3,
+        "precision": 0.013574660633484163,
+        "recall": 0.008310249307479225,
+        "f1": 0.010309278350515464
+      },
+      "date": {
+        "correct": 291,
+        "predicted": 293,
+        "expected": 361,
+        "exact": 291,
+        "precision": 0.9931740614334471,
+        "recall": 0.8060941828254847,
+        "f1": 0.8899082568807339
+      },
+      "total": {
+        "correct": 185,
+        "predicted": 226,
+        "expected": 361,
+        "exact": 185,
+        "precision": 0.8185840707964602,
+        "recall": 0.5124653739612188,
+        "f1": 0.6303236797274276
+      }
+    },
+    "all_fields_exact": 0.00554016620498615
+  },
+  "unseen_vendor_model": {
+    "documents": 165,
+    "micro": {
+      "correct": 294,
+      "predicted": 446,
+      "expected": 660,
+      "exact": 294,
+      "precision": 0.6591928251121076,
+      "recall": 0.44545454545454544,
+      "f1": 0.5316455696202531
+    },
+    "per_field": {
+      "company": {
+        "correct": 109,
+        "predicted": 141,
+        "expected": 165,
+        "exact": 109,
+        "precision": 0.7730496453900709,
+        "recall": 0.6606060606060606,
+        "f1": 0.7124183006535948
+      },
+      "address": {
+        "correct": 0,
+        "predicted": 100,
+        "expected": 165,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "date": {
+        "correct": 113,
+        "predicted": 114,
+        "expected": 165,
+        "exact": 113,
+        "precision": 0.9912280701754386,
+        "recall": 0.6848484848484848,
+        "f1": 0.8100358422939068
+      },
+      "total": {
+        "correct": 72,
+        "predicted": 91,
+        "expected": 165,
+        "exact": 72,
+        "precision": 0.7912087912087912,
+        "recall": 0.43636363636363634,
+        "f1": 0.5625
+      }
+    },
+    "all_fields_exact": 0.0
+  },
+  "unseen_vendor_baseline": {
+    "documents": 165,
+    "micro": {
+      "correct": 303,
+      "predicted": 377,
+      "expected": 660,
+      "exact": 303,
+      "precision": 0.8037135278514589,
+      "recall": 0.4590909090909091,
+      "f1": 0.5843780135004821
+    },
+    "per_field": {
+      "company": {
+        "correct": 109,
+        "predicted": 165,
+        "expected": 165,
+        "exact": 109,
+        "precision": 0.6606060606060606,
+        "recall": 0.6606060606060606,
+        "f1": 0.6606060606060606
+      },
+      "address": {
+        "correct": 0,
+        "predicted": 0,
+        "expected": 165,
+        "exact": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "date": {
+        "correct": 119,
+        "predicted": 120,
+        "expected": 165,
+        "exact": 119,
+        "precision": 0.9916666666666667,
+        "recall": 0.7212121212121212,
+        "f1": 0.8350877192982457
+      },
+      "total": {
+        "correct": 75,
+        "predicted": 92,
+        "expected": 165,
+        "exact": 75,
+        "precision": 0.8152173913043478,
+        "recall": 0.45454545454545453,
+        "f1": 0.5836575875486382
+      }
+    },
+    "all_fields_exact": 0.0
+  },
+  "checkpoint": {
+    "buckets": 256,
+    "scale": 0.018896706682221733,
+    "checksum": 917218096
+  },
+  "notes": [
+    "The actual full data experiment was executed in the GitHub-connected JavaScript runtime on pinned source metadata. Python runtime was verified against a fixed feature/probability/prediction probe, not independently rerun on the full source corpus in this environment.",
+    "Address gold values often are not fully representable in source transcripts; the strict alignment leaves very few positive address training rows.",
+    "Official test split preserved; unseen vendor means absent from fitted training split (not necessarily validation).",
+    "No real receipt text, per-document predictions, or source images bundled. All four fields must be reviewed."
+  ]
+}

@@ -1,0 +1,6879 @@
+{
+  "scope": "synthetic text-only",
+  "counts": {
+    "train": 360,
+    "validation": 90,
+    "test": 120
+  },
+  "audit": {
+    "unique_texts": 570,
+    "cross_split_groups": 0
+  },
+  "split_hashes": {
+    "train": "eed337de8f7a82349783759c227e2402e8bc0fe9a47154eac2e123da728c54f0",
+    "validation": "5a27ac9b1b810cda19ab45adfd0366c5a8a1fa732cfddb68ffffedd1d128fb01",
+    "test": "6ae080c3652cb06cebff92efcd9b1fb98a306b15b582092a995258f4a063309f"
+  },
+  "train_tokens": 9141,
+  "features": 9894,
+  "validation_thresholds": [
+    [
+      0.9837037037037037,
+      0.25
+    ],
+    [
+      0.9837037037037037,
+      0.4
+    ],
+    [
+      0.9730538922155688,
+      0.55
+    ],
+    [
+      0.889967637540453,
+      0.7
+    ],
+    [
+      0.7879858657243816,
+      0.85
+    ]
+  ],
+  "chosen_threshold": 0.4,
+  "model_sha256": "e09751ea018c1f7ac23ee3232a3ca3a1ccab718c1e2578397c4b3c354102c871",
+  "baseline": {
+    "documents": 120,
+    "micro": {
+      "correct": 302,
+      "predicted": 342,
+      "expected": 457,
+      "exact": 325,
+      "ambiguous": 0,
+      "precision": 0.8830409356725146,
+      "recall": 0.6608315098468271,
+      "f1": 0.7559449311639549
+    },
+    "per_field": {
+      "company": {
+        "correct": 80,
+        "predicted": 120,
+        "expected": 120,
+        "exact": 80,
+        "ambiguous": 0,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      "address": {
+        "correct": 0,
+        "predicted": 0,
+        "expected": 115,
+        "exact": 5,
+        "ambiguous": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      "date": {
+        "correct": 114,
+        "predicted": 114,
+        "expected": 114,
+        "exact": 120,
+        "ambiguous": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "total": {
+        "correct": 108,
+        "predicted": 108,
+        "expected": 108,
+        "exact": 120,
+        "ambiguous": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "all_fields_exact": 0.025,
+    "predictions": [
+      {
+        "id": "test-0000",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "303 Cedar Road",
+          "date": "15/06/2026",
+          "total": "725.12"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "15/06/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "725.12",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0001",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "453 Rose Street",
+          "date": "20/09/2024",
+          "total": "413.22"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "20/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "413.22",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0002",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "168 Banyan Road",
+          "date": "17/08/2022",
+          "total": "800.49"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/08/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "800.49",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0003",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "76 Banyan Lane",
+          "date": "02/03/2021",
+          "total": "869.21"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "02/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "869.21",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0004",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "116 Oak Lane",
+          "date": "21/11/2026",
+          "total": "72.12"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "21/11/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "72.12",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0005",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "181 Palm Road",
+          "date": "25/06/2021",
+          "total": "907.75"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "25/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "907.75",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0006",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "83 Rose Lane",
+          "date": "04/05/2024",
+          "total": "930.99"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "04/05/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "930.99",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0007",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "627 Oak Road",
+          "date": "12/03/2026",
+          "total": "98.85"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "12/03/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "98.85",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0008",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "445 Hill Lane",
+          "date": "02/03/2021",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "02/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0009",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "132 Cedar Lane",
+          "date": "16/05/2026",
+          "total": "477.43"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/05/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "477.43",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0010",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "745 Palm Lane",
+          "date": "13/04/2026",
+          "total": "599.51"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "13/04/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "599.51",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0011",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "366 Banyan Road",
+          "date": "18/03/2022",
+          "total": "733.94"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "18/03/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "733.94",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0012",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "203 Oak Road",
+          "date": "13/07/2022",
+          "total": "72.58"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "13/07/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "72.58",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0013",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "569 Oak Lane",
+          "date": "28/09/2025",
+          "total": "891.64"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "28/09/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "891.64",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0014",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "470 Oak Street",
+          "date": "05/04/2021",
+          "total": "121.89"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "05/04/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "121.89",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0015",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "216 Hill Street",
+          "date": "04/01/2022",
+          "total": "395.14"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "04/01/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "395.14",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0016",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "564 Rose Road",
+          "date": "23/04/2022",
+          "total": "252.05"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "23/04/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "252.05",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0017",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "868 Cedar Road",
+          "date": "16/12/2023",
+          "total": "155.40"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "155.40",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0018",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "666 Palm Street",
+          "date": "19/11/2024",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "19/11/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0019",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "509 Oak Lane",
+          "date": "20/07/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "20/07/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0020",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "631 Cedar Road",
+          "date": "21/02/2026",
+          "total": "726.11"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "21/02/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "726.11",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0021",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "72 River Road",
+          "date": "16/08/2024",
+          "total": "314.08"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/08/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "314.08",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0022",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "521 Palm Road",
+          "date": "26/06/2023",
+          "total": "350.46"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "26/06/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "350.46",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0023",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "328 Oak Road",
+          "date": "08/08/2022",
+          "total": "393.38"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "08/08/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "393.38",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0024",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "550 Cedar Road",
+          "date": "06/05/2022",
+          "total": "817.19"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "06/05/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "817.19",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0025",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "530 Cedar Lane",
+          "date": "07/05/2024",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "07/05/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0026",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "872 Cedar Lane",
+          "date": "12/03/2021",
+          "total": "863.55"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "12/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "863.55",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0027",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "720 Rose Street",
+          "date": "02/07/2025",
+          "total": "459.80"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "02/07/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "459.80",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0028",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "20 Cedar Lane",
+          "date": "16/08/2021",
+          "total": "304.13"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/08/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "304.13",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0029",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "447 Hill Road",
+          "date": "06/06/2021",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "06/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0030",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "866 River Road",
+          "date": "01/11/2023",
+          "total": "219.41"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/11/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "219.41",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0031",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "660 Cedar Road",
+          "date": "08/02/2022",
+          "total": "638.27"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "08/02/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "638.27",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0032",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "926 Banyan Road",
+          "date": "10/01/2021",
+          "total": "640.64"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "10/01/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "640.64",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0033",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "201 Oak Road",
+          "date": "21/12/2023",
+          "total": "513.73"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "21/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "513.73",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0034",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "392 Rose Lane",
+          "date": "07/08/2024",
+          "total": "661.62"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "07/08/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "661.62",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0035",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "193 Oak Road",
+          "date": null,
+          "total": "482.13"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "482.13",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0036",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "718 Cedar Lane",
+          "date": "27/09/2024",
+          "total": "246.63"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "27/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "246.63",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0037",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "411 Banyan Road",
+          "date": "01/09/2025",
+          "total": "83.83"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/09/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "83.83",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0038",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "218 Cedar Lane",
+          "date": "04/09/2025",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "04/09/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0039",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "339 River Street",
+          "date": "22/07/2025",
+          "total": "33.56"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/07/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "33.56",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0040",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "31 Hill Street",
+          "date": "09/09/2023",
+          "total": "36.45"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "09/09/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "36.45",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0041",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "320 Oak Street",
+          "date": "25/06/2021",
+          "total": "371.05"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "25/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "371.05",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0042",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "594 Hill Street",
+          "date": "04/08/2023",
+          "total": "525.23"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "04/08/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "525.23",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0043",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "188 Palm Lane",
+          "date": "20/12/2023",
+          "total": "274.63"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "20/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "274.63",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0044",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "121 Oak Lane",
+          "date": "17/09/2026",
+          "total": "458.96"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/09/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "458.96",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0045",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "810 Hill Road",
+          "date": "01/11/2021",
+          "total": "183.37"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/11/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "183.37",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0046",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "169 Rose Lane",
+          "date": "17/08/2024",
+          "total": "603.00"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/08/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "603.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0047",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "639 Cedar Lane",
+          "date": null,
+          "total": "904.22"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "904.22",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0048",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": null,
+          "date": "24/06/2023",
+          "total": "161.83"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "24/06/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "161.83",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0049",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "283 River Road",
+          "date": "19/08/2025",
+          "total": "895.05"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "19/08/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "895.05",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0050",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "744 Cedar Lane",
+          "date": "05/09/2026",
+          "total": "378.96"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "05/09/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "378.96",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0051",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "851 Banyan Lane",
+          "date": "16/10/2021",
+          "total": "784.14"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/10/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "784.14",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0052",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "367 River Road",
+          "date": "13/03/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "13/03/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0053",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "30 Palm Road",
+          "date": "06/11/2023",
+          "total": "104.92"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "06/11/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "104.92",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0054",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "401 River Street",
+          "date": "17/03/2022",
+          "total": "213.54"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/03/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "213.54",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0055",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "337 Palm Street",
+          "date": "03/05/2023",
+          "total": "126.61"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "03/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "126.61",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0056",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "307 River Road",
+          "date": "10/01/2024",
+          "total": "608.04"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "10/01/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "608.04",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0057",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "866 Banyan Road",
+          "date": "22/03/2021",
+          "total": "722.93"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "722.93",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0058",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "133 Oak Street",
+          "date": "26/01/2024",
+          "total": "108.29"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "26/01/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "108.29",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0059",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "701 Cedar Street",
+          "date": "22/06/2021",
+          "total": "455.39"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "455.39",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0060",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "593 Banyan Lane",
+          "date": "20/01/2022",
+          "total": "106.49"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "20/01/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "106.49",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0061",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "769 Oak Lane",
+          "date": "20/09/2021",
+          "total": "926.44"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "20/09/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "926.44",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0062",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "578 River Street",
+          "date": "11/03/2024",
+          "total": "436.22"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "11/03/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "436.22",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0063",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": null,
+          "date": "22/05/2025",
+          "total": "779.81"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/05/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "779.81",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0064",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "243 River Street",
+          "date": "24/09/2025",
+          "total": "600.46"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "24/09/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "600.46",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0065",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "973 River Lane",
+          "date": "05/06/2025",
+          "total": "792.59"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "05/06/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "792.59",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0066",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "575 Hill Road",
+          "date": "01/10/2023",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/10/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0067",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "417 Hill Lane",
+          "date": "05/03/2025",
+          "total": "460.67"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "05/03/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "460.67",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0068",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "276 Banyan Road",
+          "date": "06/05/2023",
+          "total": "697.62"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "06/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "697.62",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0069",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "370 Banyan Road",
+          "date": "01/05/2026",
+          "total": "96.88"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/05/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "96.88",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0070",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "767 Hill Road",
+          "date": "01/02/2022",
+          "total": "357.77"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/02/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "357.77",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0071",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "54 River Road",
+          "date": null,
+          "total": "264.42"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "264.42",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0072",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "754 Cedar Lane",
+          "date": "14/01/2023",
+          "total": "471.33"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "14/01/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "471.33",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0073",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": null,
+          "date": "11/04/2022",
+          "total": "424.55"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "11/04/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "424.55",
+            "status": "review"
+          }
+        },
+        "all_correct": true
+      },
+      {
+        "id": "test-0074",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": null,
+          "date": "13/04/2022",
+          "total": "35.29"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "13/04/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "35.29",
+            "status": "review"
+          }
+        },
+        "all_correct": true
+      },
+      {
+        "id": "test-0075",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "618 Banyan Street",
+          "date": "24/12/2023",
+          "total": "924.87"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "24/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "924.87",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0076",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "73 Banyan Street",
+          "date": "13/06/2022",
+          "total": "741.91"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "13/06/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "741.91",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0077",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "58 Banyan Street",
+          "date": "16/02/2021",
+          "total": "349.24"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/02/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "349.24",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0078",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "174 Rose Road",
+          "date": "17/05/2026",
+          "total": "524.13"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/05/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "524.13",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0079",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "633 Banyan Lane",
+          "date": "10/03/2022",
+          "total": "919.45"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "10/03/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "919.45",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0080",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "632 Banyan Lane",
+          "date": "15/01/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "15/01/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0081",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "780 Oak Street",
+          "date": "14/11/2024",
+          "total": "311.04"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "14/11/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "311.04",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0082",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "607 Cedar Street",
+          "date": "19/10/2021",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "19/10/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0083",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "654 Rose Road",
+          "date": "07/02/2025",
+          "total": "907.97"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "07/02/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "907.97",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0084",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "840 Banyan Lane",
+          "date": "01/03/2024",
+          "total": "365.50"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/03/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "365.50",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0085",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "869 Banyan Road",
+          "date": "01/02/2022",
+          "total": "730.46"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/02/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "730.46",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0086",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "627 Palm Lane",
+          "date": "17/03/2026",
+          "total": "866.89"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/03/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "866.89",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0087",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "594 Palm Street",
+          "date": "02/06/2026",
+          "total": "289.65"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "02/06/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "289.65",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0088",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "28 Rose Road",
+          "date": null,
+          "total": "612.10"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "612.10",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0089",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "646 Palm Road",
+          "date": "01/01/2025",
+          "total": "494.20"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/01/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "494.20",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0090",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "541 Rose Street",
+          "date": "07/02/2024",
+          "total": "833.31"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "07/02/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "833.31",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0091",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "654 Oak Lane",
+          "date": "18/04/2024",
+          "total": "395.12"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "18/04/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "395.12",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0092",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "419 River Lane",
+          "date": null,
+          "total": "294.38"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "294.38",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0093",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "372 Banyan Road",
+          "date": "15/05/2023",
+          "total": "904.04"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "15/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "904.04",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0094",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": null,
+          "date": "18/06/2022",
+          "total": "837.54"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "18/06/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "837.54",
+            "status": "review"
+          }
+        },
+        "all_correct": true
+      },
+      {
+        "id": "test-0095",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "51 River Street",
+          "date": "22/05/2025",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/05/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0096",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "354 Hill Lane",
+          "date": "01/07/2021",
+          "total": "916.27"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "01/07/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "916.27",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0097",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "797 Cedar Lane",
+          "date": "06/08/2021",
+          "total": "505.53"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "06/08/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "505.53",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0098",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "271 River Road",
+          "date": "22/04/2021",
+          "total": "460.35"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/04/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "460.35",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0099",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "311 Banyan Street",
+          "date": "27/05/2023",
+          "total": "364.54"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "27/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "364.54",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0100",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "358 Hill Road",
+          "date": "28/11/2025",
+          "total": "593.34"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "28/11/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "593.34",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0101",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "934 River Road",
+          "date": "14/04/2022",
+          "total": "901.71"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "14/04/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "901.71",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0102",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "872 Hill Lane",
+          "date": "11/02/2024",
+          "total": "61.14"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "11/02/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "61.14",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0103",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "831 Palm Street",
+          "date": "04/12/2026",
+          "total": "468.52"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "04/12/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "468.52",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0104",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "390 Hill Street",
+          "date": "23/03/2023",
+          "total": "836.31"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "23/03/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "836.31",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0105",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "585 Rose Lane",
+          "date": "17/09/2024",
+          "total": "428.78"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "17/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "428.78",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0106",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "526 Cedar Lane",
+          "date": "16/01/2021",
+          "total": "36.39"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "16/01/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "36.39",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0107",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "463 Banyan Street",
+          "date": "27/08/2023",
+          "total": "773.15"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "27/08/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "773.15",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0108",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "333 Cedar Street",
+          "date": "24/08/2021",
+          "total": "92.62"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "24/08/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "92.62",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0109",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "18 Oak Road",
+          "date": null,
+          "total": "554.00"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "554.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0110",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "684 Banyan Street",
+          "date": "03/12/2023",
+          "total": "934.18"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "03/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "934.18",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0111",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "788 Palm Street",
+          "date": "11/11/2024",
+          "total": "664.99"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "11/11/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "664.99",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0112",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "214 Cedar Road",
+          "date": "22/06/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/06/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0113",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "116 Hill Street",
+          "date": "26/04/2021",
+          "total": "90.91"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "26/04/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "90.91",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0114",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "648 River Lane",
+          "date": "25/06/2022",
+          "total": "813.60"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "25/06/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "813.60",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0115",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "337 River Street",
+          "date": "19/12/2026",
+          "total": "839.64"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "19/12/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "839.64",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0116",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "944 Rose Lane",
+          "date": "18/09/2024",
+          "total": "441.53"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "18/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "441.53",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0117",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "452 Banyan Lane",
+          "date": "21/02/2024",
+          "total": "845.58"
+        },
+        "predicted": {
+          "company": {
+            "value": "SALES RECEIPT",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "21/02/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "845.58",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0118",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "269 River Road",
+          "date": "14/12/2023",
+          "total": "753.97"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "14/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "753.97",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0119",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "764 Rose Street",
+          "date": "15/07/2026",
+          "total": "660.95"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "15/07/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "660.95",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      }
+    ]
+  },
+  "linear_ner": {
+    "documents": 120,
+    "micro": {
+      "correct": 280,
+      "predicted": 386,
+      "expected": 457,
+      "exact": 303,
+      "ambiguous": 33,
+      "precision": 0.7253886010362695,
+      "recall": 0.612691466083151,
+      "f1": 0.66429418742586
+    },
+    "per_field": {
+      "company": {
+        "correct": 89,
+        "predicted": 120,
+        "expected": 120,
+        "exact": 89,
+        "ambiguous": 0,
+        "precision": 0.7416666666666667,
+        "recall": 0.7416666666666667,
+        "f1": 0.7416666666666667
+      },
+      "address": {
+        "correct": 115,
+        "predicted": 115,
+        "expected": 115,
+        "exact": 120,
+        "ambiguous": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "date": {
+        "correct": 76,
+        "predicted": 76,
+        "expected": 114,
+        "exact": 82,
+        "ambiguous": 0,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      "total": {
+        "correct": 0,
+        "predicted": 75,
+        "expected": 108,
+        "exact": 12,
+        "ambiguous": 33,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      }
+    },
+    "all_fields_exact": 0.016666666666666666,
+    "predictions": [
+      {
+        "id": "test-0000",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "303 Cedar Road",
+          "date": "15/06/2026",
+          "total": "725.12"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "303 Cedar Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "15/06/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0001",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "453 Rose Street",
+          "date": "20/09/2024",
+          "total": "413.22"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "453 Rose Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0002",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "168 Banyan Road",
+          "date": "17/08/2022",
+          "total": "800.49"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise",
+            "status": "review"
+          },
+          "address": {
+            "value": "168 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "17/08/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0003",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "76 Banyan Lane",
+          "date": "02/03/2021",
+          "total": "869.21"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "76 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "02/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0004",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "116 Oak Lane",
+          "date": "21/11/2026",
+          "total": "72.12"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "116 Oak Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0005",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "181 Palm Road",
+          "date": "25/06/2021",
+          "total": "907.75"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise",
+            "status": "review"
+          },
+          "address": {
+            "value": "181 Palm Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "25/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0006",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "83 Rose Lane",
+          "date": "04/05/2024",
+          "total": "930.99"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "83 Rose Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "04/05/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0007",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "627 Oak Road",
+          "date": "12/03/2026",
+          "total": "98.85"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "627 Oak Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0008",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "445 Hill Lane",
+          "date": "02/03/2021",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "445 Hill Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "02/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0009",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "132 Cedar Lane",
+          "date": "16/05/2026",
+          "total": "477.43"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "132 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "16/05/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0010",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "745 Palm Lane",
+          "date": "13/04/2026",
+          "total": "599.51"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "745 Palm Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0011",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "366 Banyan Road",
+          "date": "18/03/2022",
+          "total": "733.94"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise",
+            "status": "review"
+          },
+          "address": {
+            "value": "366 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "18/03/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0012",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "203 Oak Road",
+          "date": "13/07/2022",
+          "total": "72.58"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "203 Oak Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "13/07/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0013",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "569 Oak Lane",
+          "date": "28/09/2025",
+          "total": "891.64"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "569 Oak Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0014",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "470 Oak Street",
+          "date": "05/04/2021",
+          "total": "121.89"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple",
+            "status": "review"
+          },
+          "address": {
+            "value": "470 Oak Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "05/04/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0015",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "216 Hill Street",
+          "date": "04/01/2022",
+          "total": "395.14"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "216 Hill Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "04/01/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0016",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "564 Rose Road",
+          "date": "23/04/2022",
+          "total": "252.05"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "564 Rose Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0017",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "868 Cedar Road",
+          "date": "16/12/2023",
+          "total": "155.40"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "868 Cedar Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "16/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0018",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "666 Palm Street",
+          "date": "19/11/2024",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "666 Palm Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "19/11/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": true
+      },
+      {
+        "id": "test-0019",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "509 Oak Lane",
+          "date": "20/07/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "509 Oak Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0020",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "631 Cedar Road",
+          "date": "21/02/2026",
+          "total": "726.11"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple",
+            "status": "review"
+          },
+          "address": {
+            "value": "631 Cedar Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "21/02/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0021",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "72 River Road",
+          "date": "16/08/2024",
+          "total": "314.08"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "72 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "16/08/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0022",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "521 Palm Road",
+          "date": "26/06/2023",
+          "total": "350.46"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "521 Palm Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0023",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "328 Oak Road",
+          "date": "08/08/2022",
+          "total": "393.38"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "328 Oak Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "08/08/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0024",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "550 Cedar Road",
+          "date": "06/05/2022",
+          "total": "817.19"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "550 Cedar Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "06/05/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0025",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "530 Cedar Lane",
+          "date": "07/05/2024",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "530 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0026",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "872 Cedar Lane",
+          "date": "12/03/2021",
+          "total": "863.55"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "872 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "12/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0027",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "720 Rose Street",
+          "date": "02/07/2025",
+          "total": "459.80"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "720 Rose Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "02/07/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0028",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "20 Cedar Lane",
+          "date": "16/08/2021",
+          "total": "304.13"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "20 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0029",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "447 Hill Road",
+          "date": "06/06/2021",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "447 Hill Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "06/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0030",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "866 River Road",
+          "date": "01/11/2023",
+          "total": "219.41"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "866 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/11/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0031",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "660 Cedar Road",
+          "date": "08/02/2022",
+          "total": "638.27"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "660 Cedar Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0032",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "926 Banyan Road",
+          "date": "10/01/2021",
+          "total": "640.64"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "926 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "10/01/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0033",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "201 Oak Road",
+          "date": "21/12/2023",
+          "total": "513.73"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "201 Oak Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "21/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0034",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "392 Rose Lane",
+          "date": "07/08/2024",
+          "total": "661.62"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "392 Rose Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0035",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "193 Oak Road",
+          "date": null,
+          "total": "482.13"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "193 Oak Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0036",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "718 Cedar Lane",
+          "date": "27/09/2024",
+          "total": "246.63"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "718 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "27/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0037",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "411 Banyan Road",
+          "date": "01/09/2025",
+          "total": "83.83"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "411 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0038",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "218 Cedar Lane",
+          "date": "04/09/2025",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "218 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "04/09/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0039",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "339 River Street",
+          "date": "22/07/2025",
+          "total": "33.56"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "339 River Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "22/07/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0040",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "31 Hill Street",
+          "date": "09/09/2023",
+          "total": "36.45"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "31 Hill Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0041",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "320 Oak Street",
+          "date": "25/06/2021",
+          "total": "371.05"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise",
+            "status": "review"
+          },
+          "address": {
+            "value": "320 Oak Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "25/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0042",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "594 Hill Street",
+          "date": "04/08/2023",
+          "total": "525.23"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "594 Hill Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "04/08/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0043",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "188 Palm Lane",
+          "date": "20/12/2023",
+          "total": "274.63"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "188 Palm Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0044",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "121 Oak Lane",
+          "date": "17/09/2026",
+          "total": "458.96"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "121 Oak Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "17/09/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0045",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "810 Hill Road",
+          "date": "01/11/2021",
+          "total": "183.37"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "810 Hill Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/11/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0046",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "169 Rose Lane",
+          "date": "17/08/2024",
+          "total": "603.00"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "169 Rose Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0047",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "639 Cedar Lane",
+          "date": null,
+          "total": "904.22"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "639 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0048",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": null,
+          "date": "24/06/2023",
+          "total": "161.83"
+        },
+        "predicted": {
+          "company": {
+            "value": "Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "24/06/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0049",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "283 River Road",
+          "date": "19/08/2025",
+          "total": "895.05"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "283 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0050",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "744 Cedar Lane",
+          "date": "05/09/2026",
+          "total": "378.96"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "744 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "05/09/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0051",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "851 Banyan Lane",
+          "date": "16/10/2021",
+          "total": "784.14"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "851 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "16/10/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0052",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "367 River Road",
+          "date": "13/03/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "367 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0053",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "30 Palm Road",
+          "date": "06/11/2023",
+          "total": "104.92"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "30 Palm Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "06/11/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0054",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "401 River Street",
+          "date": "17/03/2022",
+          "total": "213.54"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "401 River Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "17/03/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0055",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "337 Palm Street",
+          "date": "03/05/2023",
+          "total": "126.61"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "337 Palm Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0056",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "307 River Road",
+          "date": "10/01/2024",
+          "total": "608.04"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "307 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "10/01/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0057",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "866 Banyan Road",
+          "date": "22/03/2021",
+          "total": "722.93"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "866 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "22/03/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0058",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "133 Oak Street",
+          "date": "26/01/2024",
+          "total": "108.29"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "133 Oak Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0059",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "701 Cedar Street",
+          "date": "22/06/2021",
+          "total": "455.39"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "701 Cedar Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "22/06/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0060",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "593 Banyan Lane",
+          "date": "20/01/2022",
+          "total": "106.49"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "593 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "20/01/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0061",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "769 Oak Lane",
+          "date": "20/09/2021",
+          "total": "926.44"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "769 Oak Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0062",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "578 River Street",
+          "date": "11/03/2024",
+          "total": "436.22"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "578 River Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "11/03/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0063",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": null,
+          "date": "22/05/2025",
+          "total": "779.81"
+        },
+        "predicted": {
+          "company": {
+            "value": "Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "22/05/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0064",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "243 River Street",
+          "date": "24/09/2025",
+          "total": "600.46"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "243 River Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0065",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "973 River Lane",
+          "date": "05/06/2025",
+          "total": "792.59"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "973 River Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "05/06/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0066",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "575 Hill Road",
+          "date": "01/10/2023",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "575 Hill Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/10/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": true
+      },
+      {
+        "id": "test-0067",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "417 Hill Lane",
+          "date": "05/03/2025",
+          "total": "460.67"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "417 Hill Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0068",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "276 Banyan Road",
+          "date": "06/05/2023",
+          "total": "697.62"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "276 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "06/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0069",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "370 Banyan Road",
+          "date": "01/05/2026",
+          "total": "96.88"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "370 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/05/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0070",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "767 Hill Road",
+          "date": "01/02/2022",
+          "total": "357.77"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "767 Hill Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0071",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "54 River Road",
+          "date": null,
+          "total": "264.42"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "54 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0072",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "754 Cedar Lane",
+          "date": "14/01/2023",
+          "total": "471.33"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "754 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "14/01/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0073",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": null,
+          "date": "11/04/2022",
+          "total": "424.55"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0074",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": null,
+          "date": "13/04/2022",
+          "total": "35.29"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": "13/04/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0075",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "618 Banyan Street",
+          "date": "24/12/2023",
+          "total": "924.87"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "618 Banyan Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "24/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0076",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "73 Banyan Street",
+          "date": "13/06/2022",
+          "total": "741.91"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "73 Banyan Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0077",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "58 Banyan Street",
+          "date": "16/02/2021",
+          "total": "349.24"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise",
+            "status": "review"
+          },
+          "address": {
+            "value": "58 Banyan Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "16/02/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0078",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "174 Rose Road",
+          "date": "17/05/2026",
+          "total": "524.13"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "174 Rose Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "17/05/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0079",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "633 Banyan Lane",
+          "date": "10/03/2022",
+          "total": "919.45"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "633 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0080",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "632 Banyan Lane",
+          "date": "15/01/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "632 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "15/01/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0081",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "780 Oak Street",
+          "date": "14/11/2024",
+          "total": "311.04"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "780 Oak Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "14/11/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0082",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "607 Cedar Street",
+          "date": "19/10/2021",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "607 Cedar Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0083",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "654 Rose Road",
+          "date": "07/02/2025",
+          "total": "907.97"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "654 Rose Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "07/02/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0084",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "840 Banyan Lane",
+          "date": "01/03/2024",
+          "total": "365.50"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "840 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/03/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0085",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "869 Banyan Road",
+          "date": "01/02/2022",
+          "total": "730.46"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "869 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0086",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "627 Palm Lane",
+          "date": "17/03/2026",
+          "total": "866.89"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "627 Palm Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "17/03/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0087",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "594 Palm Street",
+          "date": "02/06/2026",
+          "total": "289.65"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "594 Palm Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "02/06/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0088",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "28 Rose Road",
+          "date": null,
+          "total": "612.10"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "28 Rose Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0089",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "646 Palm Road",
+          "date": "01/01/2025",
+          "total": "494.20"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "646 Palm Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/01/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0090",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "541 Rose Street",
+          "date": "07/02/2024",
+          "total": "833.31"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "541 Rose Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "07/02/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0091",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "654 Oak Lane",
+          "date": "18/04/2024",
+          "total": "395.12"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "654 Oak Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0092",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "419 River Lane",
+          "date": null,
+          "total": "294.38"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple",
+            "status": "review"
+          },
+          "address": {
+            "value": "419 River Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0093",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "372 Banyan Road",
+          "date": "15/05/2023",
+          "total": "904.04"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "372 Banyan Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "15/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0094",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": null,
+          "date": "18/06/2022",
+          "total": "837.54"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": null,
+            "status": "missing"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0095",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "51 River Street",
+          "date": "22/05/2025",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "51 River Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "22/05/2025",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0096",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "354 Hill Lane",
+          "date": "01/07/2021",
+          "total": "916.27"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "354 Hill Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "01/07/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0097",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "797 Cedar Lane",
+          "date": "06/08/2021",
+          "total": "505.53"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "797 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0098",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "271 River Road",
+          "date": "22/04/2021",
+          "total": "460.35"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "271 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "22/04/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0099",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "311 Banyan Street",
+          "date": "27/05/2023",
+          "total": "364.54"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral Stationery",
+            "status": "review"
+          },
+          "address": {
+            "value": "311 Banyan Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "27/05/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0100",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "358 Hill Road",
+          "date": "28/11/2025",
+          "total": "593.34"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "358 Hill Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0101",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "934 River Road",
+          "date": "14/04/2022",
+          "total": "901.71"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "934 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": "14/04/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0102",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "872 Hill Lane",
+          "date": "11/02/2024",
+          "total": "61.14"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "872 Hill Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "11/02/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0103",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "831 Palm Street",
+          "date": "04/12/2026",
+          "total": "468.52"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "831 Palm Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0104",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "390 Hill Street",
+          "date": "23/03/2023",
+          "total": "836.31"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "390 Hill Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "23/03/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0105",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "585 Rose Lane",
+          "date": "17/09/2024",
+          "total": "428.78"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "585 Rose Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "17/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0106",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "526 Cedar Lane",
+          "date": "16/01/2021",
+          "total": "36.39"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "526 Cedar Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0107",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "463 Banyan Street",
+          "date": "27/08/2023",
+          "total": "773.15"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "463 Banyan Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "27/08/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0108",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "333 Cedar Street",
+          "date": "24/08/2021",
+          "total": "92.62"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "333 Cedar Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "24/08/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0109",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "18 Oak Road",
+          "date": null,
+          "total": "554.00"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "18 Oak Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0110",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "684 Banyan Street",
+          "date": "03/12/2023",
+          "total": "934.18"
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow",
+            "status": "review"
+          },
+          "address": {
+            "value": "684 Banyan Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "03/12/2023",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0111",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "788 Palm Street",
+          "date": "11/11/2024",
+          "total": "664.99"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "788 Palm Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "11/11/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0112",
+        "gold": {
+          "company": "Willow Hardware",
+          "address": "214 Cedar Road",
+          "date": "22/06/2026",
+          "total": null
+        },
+        "predicted": {
+          "company": {
+            "value": "Willow Hardware",
+            "status": "review"
+          },
+          "address": {
+            "value": "214 Cedar Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": null,
+            "status": "missing"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0113",
+        "gold": {
+          "company": "Coral Stationery",
+          "address": "116 Hill Street",
+          "date": "26/04/2021",
+          "total": "90.91"
+        },
+        "predicted": {
+          "company": {
+            "value": "Coral",
+            "status": "review"
+          },
+          "address": {
+            "value": "116 Hill Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "26/04/2021",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0114",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "648 River Lane",
+          "date": "25/06/2022",
+          "total": "813.60"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise Outlet",
+            "status": "review"
+          },
+          "address": {
+            "value": "648 River Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "25/06/2022",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0115",
+        "gold": {
+          "company": "Maple Pantry",
+          "address": "337 River Street",
+          "date": "19/12/2026",
+          "total": "839.64"
+        },
+        "predicted": {
+          "company": {
+            "value": "Maple Pantry",
+            "status": "review"
+          },
+          "address": {
+            "value": "337 River Street",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0116",
+        "gold": {
+          "company": "Sunrise Outlet",
+          "address": "944 Rose Lane",
+          "date": "18/09/2024",
+          "total": "441.53"
+        },
+        "predicted": {
+          "company": {
+            "value": "Sunrise",
+            "status": "review"
+          },
+          "address": {
+            "value": "944 Rose Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "18/09/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0117",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "452 Banyan Lane",
+          "date": "21/02/2024",
+          "total": "845.58"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "452 Banyan Lane",
+            "status": "review"
+          },
+          "date": {
+            "value": "21/02/2024",
+            "status": "review"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0118",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "269 River Road",
+          "date": "14/12/2023",
+          "total": "753.97"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "269 River Road",
+            "status": "review"
+          },
+          "date": {
+            "value": null,
+            "status": "missing"
+          },
+          "total": {
+            "value": "1000.00",
+            "status": "review"
+          }
+        },
+        "all_correct": false
+      },
+      {
+        "id": "test-0119",
+        "gold": {
+          "company": "Silverline Market",
+          "address": "764 Rose Street",
+          "date": "15/07/2026",
+          "total": "660.95"
+        },
+        "predicted": {
+          "company": {
+            "value": "Silverline Market",
+            "status": "review"
+          },
+          "address": {
+            "value": "764 Rose Street",
+            "status": "review"
+          },
+          "date": {
+            "value": "15/07/2026",
+            "status": "review"
+          },
+          "total": {
+            "value": null,
+            "status": "ambiguous"
+          }
+        },
+        "all_correct": false
+      }
+    ]
+  }
+}

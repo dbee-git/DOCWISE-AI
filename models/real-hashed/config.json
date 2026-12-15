@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "buckets": 256,
+  "scale": 0.018896706682221733,
+  "checksum_fnv1a": 917218096,
+  "threshold": 0.5,
+  "training": "SROIE annotated transcripts; 477 official train documents, vendor-group validation 149",
+  "source_revision": "77c4c11490e3c4179ee22f86611569c71c04b5f9",
+  "selected_epoch": 4,
+  "fields": [
+    "company",
+    "address",
+    "date",
+    "total"
+  ]
+}

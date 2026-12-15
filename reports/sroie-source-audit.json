@@ -1,0 +1,10 @@
+{
+  "scope": "Audit of public SROIE GitHub metadata via GitHub API; original exact contiguous word alignment policy, not OCR or model evaluation",
+  "repository": "jsdnrs/ICDAR2019-SROIE",
+  "revision": "77c4c11490e3c4179ee22f86611569c71c04b5f9",
+  "train": {"documents":626,"unique_ids":626,"fully_aligned_by_v1":5,"missing_entity_values":2,"invalid_box_counts":0,"distinct_vendor_keys":227,"alignment_issues":{"address: missing alignment":579,"total: multiple alignments":448,"date: multiple alignments":124,"date: missing alignment":9,"company: missing alignment":17,"total: missing alignment":4,"company: multiple alignments":14}},
+  "test": {"documents":361,"unique_ids":361,"fully_aligned_by_v1":4,"missing_entity_values":0,"invalid_box_counts":0,"distinct_vendor_keys":153,"alignment_issues":{"company: multiple alignments":5,"total: multiple alignments":258,"address: missing alignment":344,"date: multiple alignments":62,"company: missing alignment":13,"date: missing alignment":12,"total: missing alignment":3}},
+  "cross_official_split_vendor_keys":70,
+  "cross_official_split_duplicate_texts":0,
+  "interpretation":"Some annotated addresses are not fully present in the supplied transcript. Repeated totals and dates are common. Dropping every partially aligned receipt would leave almost no training data. The v2 pipeline masks unresolved fields, retains partially aligned training rows, and reports source representability. Audit uses JavaScript Unicode letter/number normalization equivalent for typical Latin receipt text; rerun Python adapter for final exact counts. Raw receipt text was not bundled."
+}

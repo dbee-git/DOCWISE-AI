@@ -1,0 +1,7 @@
+v3 release packaging checks
+.................................................                        [100%]
+49 passed in 3.30s
+Browser smoke passed: sample, evidence, review gating, correction, JSON/CSV downloads, selected engine, pasted text, mobile, clear.
+Shell syntax and JavaScript syntax passed. Actual trained DistilBERT checkpoint is not included; fusion API tests use a controlled substitute. Remote GitHub Actions not run.
+
+Actual HTTP status and multipart text extraction passed.

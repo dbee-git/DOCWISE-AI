@@ -1,0 +1,5861 @@
+{
+  "scope": "new synthetic receipt layouts; rendered images, not real-world accuracy; fixed engines and thresholds, no tuning",
+  "seed": 92613,
+  "documents": 24,
+  "variants": {
+    "clean": 6,
+    "skew 1.4 degrees": 6,
+    "downsample + blur": 6,
+    "JPEG quality 40": 6
+  },
+  "mean_character_error_rate": 0.0,
+  "mean_ocr_ms": 308.0125,
+  "checkpoint_hashes": {
+    "linear": "e09751ea018c1f7ac23ee3232a3ca3a1ccab718c1e2578397c4b3c354102c871",
+    "neural": "bd1b3b0903d2151dd8434213162f55e8d3bfa070ee7c3fe13f3ab125dfbe6c53"
+  },
+  "text": {
+    "rules": {
+      "documents": 24,
+      "micro": {
+        "correct": 72,
+        "predicted": 78,
+        "expected": 96,
+        "exact": 72,
+        "ambiguous": 0,
+        "precision": 0.9230769230769231,
+        "recall": 0.75,
+        "f1": 0.8275862068965517
+      },
+      "per_field": {
+        "company": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "address": {
+          "correct": 6,
+          "predicted": 6,
+          "expected": 24,
+          "exact": 6,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4
+        },
+        "date": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "total": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "all_fields_exact": 0.25,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "734.44",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "24/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "545.91",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "157.07",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "17/07/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "682.18",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "490.74",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "547.43",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "187.96",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "04/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "501.90",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "526.54",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "05/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "387.72",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "565.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "19/01/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "542.28",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "351.66",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.93",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "344.14",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "14/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "556.50",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "299.40",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "209 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "03/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "274.31",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "635.57",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "09/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "131.24",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "572.97",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.37",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "745.91",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "26/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "466.13",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        }
+      ]
+    },
+    "linear": {
+      "documents": 24,
+      "micro": {
+        "correct": 78,
+        "predicted": 84,
+        "expected": 96,
+        "exact": 78,
+        "ambiguous": 0,
+        "precision": 0.9285714285714286,
+        "recall": 0.8125,
+        "f1": 0.8666666666666666
+      },
+      "per_field": {
+        "company": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "address": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "date": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "total": {
+          "correct": 12,
+          "predicted": 12,
+          "expected": 24,
+          "exact": 12,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      },
+      "all_fields_exact": 0.25,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "187 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "734.44",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "24/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "157.07",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "428 Forest Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/07/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "442 Bridge Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "490.74",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "187.96",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "334 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "04/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "93 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "526.54",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "05/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "565.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "291 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "19/01/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "450 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "351.66",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "344.14",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "299 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "14/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "494 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "299.40",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "209 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "03/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "635.57",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "242 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "09/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "349 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "572.97",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "745.91",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "78 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "26/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        }
+      ]
+    },
+    "hybrid": {
+      "documents": 24,
+      "micro": {
+        "correct": 84,
+        "predicted": 96,
+        "expected": 96,
+        "exact": 84,
+        "ambiguous": 0,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875
+      },
+      "per_field": {
+        "company": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "address": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "date": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "total": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "all_fields_exact": 0.5,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "187 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "734.44",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "24/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "545.91",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "157.07",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "428 Forest Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/07/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "682.18",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "442 Bridge Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "490.74",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "547.43",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "187.96",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "334 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "04/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "501.90",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "93 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "526.54",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "05/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "387.72",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "565.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "291 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "19/01/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "542.28",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "450 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "351.66",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.93",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "344.14",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "299 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "14/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "556.50",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "494 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "299.40",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "209 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "03/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "274.31",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "635.57",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "242 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "09/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "131.24",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "349 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "572.97",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.37",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "745.91",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "78 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "26/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "466.13",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        }
+      ]
+    },
+    "neural": {
+      "documents": 24,
+      "micro": {
+        "correct": 31,
+        "predicted": 51,
+        "expected": 96,
+        "exact": 31,
+        "ambiguous": 7,
+        "precision": 0.6078431372549019,
+        "recall": 0.3229166666666667,
+        "f1": 0.4217687074829932
+      },
+      "per_field": {
+        "company": {
+          "correct": 11,
+          "predicted": 17,
+          "expected": 24,
+          "exact": 11,
+          "ambiguous": 7,
+          "precision": 0.6470588235294118,
+          "recall": 0.4583333333333333,
+          "f1": 0.5365853658536585
+        },
+        "address": {
+          "correct": 3,
+          "predicted": 17,
+          "expected": 24,
+          "exact": 3,
+          "ambiguous": 0,
+          "precision": 0.17647058823529413,
+          "recall": 0.125,
+          "f1": 0.14634146341463414
+        },
+        "date": {
+          "correct": 12,
+          "predicted": 12,
+          "expected": 24,
+          "exact": 12,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "total": {
+          "correct": 5,
+          "predicted": 5,
+          "expected": 24,
+          "exact": 5,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.20833333333333334,
+          "f1": 0.3448275862068966
+        }
+      },
+      "all_fields_exact": 0.0,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "452 Forest Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "428 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "682.18",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "431 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Elm",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "501.90",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "387.72",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "335 Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "444 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "299 Lake",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "556.50",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "73 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "Elm",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "68.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "118 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        }
+      ]
+    }
+  },
+  "ocr": {
+    "rules": {
+      "documents": 24,
+      "micro": {
+        "correct": 72,
+        "predicted": 78,
+        "expected": 96,
+        "exact": 72,
+        "ambiguous": 0,
+        "precision": 0.9230769230769231,
+        "recall": 0.75,
+        "f1": 0.8275862068965517
+      },
+      "per_field": {
+        "company": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "address": {
+          "correct": 6,
+          "predicted": 6,
+          "expected": 24,
+          "exact": 6,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4
+        },
+        "date": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "total": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "all_fields_exact": 0.25,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "734.44",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "24/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "545.91",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "157.07",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "17/07/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "682.18",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "490.74",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "547.43",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "187.96",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "04/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "501.90",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "526.54",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "05/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "387.72",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "565.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "19/01/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "542.28",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "351.66",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.93",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "344.14",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "14/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "556.50",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "299.40",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "209 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "03/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "274.31",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "635.57",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "09/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "131.24",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "572.97",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.37",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "745.91",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "26/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "466.13",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        }
+      ]
+    },
+    "linear": {
+      "documents": 24,
+      "micro": {
+        "correct": 78,
+        "predicted": 84,
+        "expected": 96,
+        "exact": 78,
+        "ambiguous": 0,
+        "precision": 0.9285714285714286,
+        "recall": 0.8125,
+        "f1": 0.8666666666666666
+      },
+      "per_field": {
+        "company": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "address": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "date": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "total": {
+          "correct": 12,
+          "predicted": 12,
+          "expected": 24,
+          "exact": 12,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        }
+      },
+      "all_fields_exact": 0.25,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "187 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "734.44",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "24/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "157.07",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "428 Forest Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/07/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "442 Bridge Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "490.74",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "187.96",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "334 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "04/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "93 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "526.54",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "05/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "565.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "291 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "19/01/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "450 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "351.66",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "344.14",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "299 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "14/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "494 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "299.40",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "209 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "03/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "635.57",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "242 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "09/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "349 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "572.97",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "745.91",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "78 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "26/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        }
+      ]
+    },
+    "hybrid": {
+      "documents": 24,
+      "micro": {
+        "correct": 84,
+        "predicted": 96,
+        "expected": 96,
+        "exact": 84,
+        "ambiguous": 0,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875
+      },
+      "per_field": {
+        "company": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "address": {
+          "correct": 18,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 18,
+          "ambiguous": 0,
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "date": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "total": {
+          "correct": 24,
+          "predicted": 24,
+          "expected": 24,
+          "exact": 24,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "all_fields_exact": 0.5,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "187 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "734.44",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "24/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "545.91",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "157.07",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "428 Forest Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/07/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "682.18",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "442 Bridge Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "490.74",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177 Forest Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "07/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "547.43",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "187.96",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "334 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "04/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "501.90",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "93 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "526.54",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "05/09/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "387.72",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "565.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "291 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "19/01/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "542.28",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "450 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "351.66",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.93",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "344.14",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "299 Lake Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "14/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "556.50",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "494 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "299.40",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "209 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "03/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "274.31",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "635.57",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "242 Elm Way",
+              "status": "review"
+            },
+            "date": {
+              "value": "09/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "131.24",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "RETAIL SALE",
+              "status": "review"
+            },
+            "address": {
+              "value": "349 Elm Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "572.97",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "68.37",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "745.91",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": "Granite Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "78 Bridge Avenue",
+              "status": "review"
+            },
+            "date": {
+              "value": "26/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": "466.13",
+              "status": "review"
+            }
+          },
+          "all_correct": true
+        }
+      ]
+    },
+    "neural": {
+      "documents": 24,
+      "micro": {
+        "correct": 31,
+        "predicted": 51,
+        "expected": 96,
+        "exact": 31,
+        "ambiguous": 7,
+        "precision": 0.6078431372549019,
+        "recall": 0.3229166666666667,
+        "f1": 0.4217687074829932
+      },
+      "per_field": {
+        "company": {
+          "correct": 11,
+          "predicted": 17,
+          "expected": 24,
+          "exact": 11,
+          "ambiguous": 7,
+          "precision": 0.6470588235294118,
+          "recall": 0.4583333333333333,
+          "f1": 0.5365853658536585
+        },
+        "address": {
+          "correct": 3,
+          "predicted": 17,
+          "expected": 24,
+          "exact": 3,
+          "ambiguous": 0,
+          "precision": 0.17647058823529413,
+          "recall": 0.125,
+          "f1": 0.14634146341463414
+        },
+        "date": {
+          "correct": 12,
+          "predicted": 12,
+          "expected": 24,
+          "exact": 12,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "total": {
+          "correct": 5,
+          "predicted": 5,
+          "expected": 24,
+          "exact": 5,
+          "ambiguous": 0,
+          "precision": 1.0,
+          "recall": 0.20833333333333334,
+          "f1": 0.3448275862068966
+        }
+      },
+      "all_fields_exact": 0.0,
+      "predictions": [
+        {
+          "id": "stress-000",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "187 Bridge Avenue",
+            "date": "06/05/2025",
+            "total": "734.44"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "06/05/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-001",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "178 Forest Avenue",
+            "date": "24/09/2025",
+            "total": "545.91"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "178 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-002",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "452 Forest Road",
+            "date": "16/12/2025",
+            "total": "157.07"
+          },
+          "predicted": {
+            "company": {
+              "value": "Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "452 Forest Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "16/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-003",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "428 Forest Road",
+            "date": "17/07/2025",
+            "total": "682.18"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "428 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "682.18",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-004",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "442 Bridge Way",
+            "date": "07/12/2025",
+            "total": "490.74"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "07/12/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-005",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "177 Forest Avenue",
+            "date": "07/03/2025",
+            "total": "547.43"
+          },
+          "predicted": {
+            "company": {
+              "value": "Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "177",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-006",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "431 Forest Way",
+            "date": "13/10/2025",
+            "total": "187.96"
+          },
+          "predicted": {
+            "company": {
+              "value": "Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "431 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": "13/10/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-007",
+          "gold": {
+            "company": "Indigo Supplies",
+            "address": "334 Elm Way",
+            "date": "04/04/2025",
+            "total": "501.90"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "Elm",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "501.90",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-008",
+          "gold": {
+            "company": "Topaz Outlet",
+            "address": "93 Bridge Road",
+            "date": "20/04/2025",
+            "total": "526.54"
+          },
+          "predicted": {
+            "company": {
+              "value": "Topaz Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-009",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "335 Lake Avenue",
+            "date": "05/09/2025",
+            "total": "387.72"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": "335 Lake",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "387.72",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-010",
+          "gold": {
+            "company": "Jasper Trading",
+            "address": "335 Bridge Avenue",
+            "date": "23/04/2025",
+            "total": "565.37"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "335 Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": "23/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-011",
+          "gold": {
+            "company": "Granite Outlet",
+            "address": "291 Bridge Avenue",
+            "date": "19/01/2025",
+            "total": "542.28"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-012",
+          "gold": {
+            "company": "Quartz Supplies",
+            "address": "450 Bridge Road",
+            "date": "17/03/2025",
+            "total": "351.66"
+          },
+          "predicted": {
+            "company": {
+              "value": "Quartz Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "17/03/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-013",
+          "gold": {
+            "company": "Indigo Trading",
+            "address": "56 Bridge Avenue",
+            "date": "13/08/2025",
+            "total": "68.93"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "56 Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-014",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "444 Bridge Road",
+            "date": "20/04/2025",
+            "total": "344.14"
+          },
+          "predicted": {
+            "company": {
+              "value": "Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "444 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "20/04/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-015",
+          "gold": {
+            "company": "Amber Supplies",
+            "address": "299 Lake Avenue",
+            "date": "14/03/2025",
+            "total": "556.50"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "299 Lake",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "556.50",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-016",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "494 Elm Avenue",
+            "date": "10/06/2025",
+            "total": "299.40"
+          },
+          "predicted": {
+            "company": {
+              "value": "Jasper Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "10/06/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-017",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "209 Elm Road",
+            "date": "03/04/2025",
+            "total": "274.31"
+          },
+          "predicted": {
+            "company": {
+              "value": "Supplies",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-018",
+          "gold": {
+            "company": "Quartz Trading",
+            "address": "73 Forest Road",
+            "date": "08/02/2025",
+            "total": "635.57"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "73 Forest",
+              "status": "review"
+            },
+            "date": {
+              "value": "08/02/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-019",
+          "gold": {
+            "company": "Indigo Outlet",
+            "address": "242 Elm Way",
+            "date": "09/08/2025",
+            "total": "131.24"
+          },
+          "predicted": {
+            "company": {
+              "value": "Indigo Outlet",
+              "status": "review"
+            },
+            "address": {
+              "value": "Elm",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-020",
+          "gold": {
+            "company": "Topaz Trading",
+            "address": "349 Elm Avenue",
+            "date": "21/08/2025",
+            "total": "572.97"
+          },
+          "predicted": {
+            "company": {
+              "value": "Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": null,
+              "status": "missing"
+            },
+            "date": {
+              "value": "21/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-021",
+          "gold": {
+            "company": "Amber Trading",
+            "address": "491 Elm Road",
+            "date": "13/10/2025",
+            "total": "68.37"
+          },
+          "predicted": {
+            "company": {
+              "value": "Amber Trading",
+              "status": "review"
+            },
+            "address": {
+              "value": "491 Elm",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": "68.37",
+              "status": "review"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-022",
+          "gold": {
+            "company": "Jasper Supplies",
+            "address": "118 Bridge Road",
+            "date": "11/08/2025",
+            "total": "745.91"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "118 Bridge Road",
+              "status": "review"
+            },
+            "date": {
+              "value": "11/08/2025",
+              "status": "review"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        },
+        {
+          "id": "stress-023",
+          "gold": {
+            "company": "Granite Supplies",
+            "address": "78 Bridge Avenue",
+            "date": "26/03/2025",
+            "total": "466.13"
+          },
+          "predicted": {
+            "company": {
+              "value": null,
+              "status": "ambiguous"
+            },
+            "address": {
+              "value": "Bridge",
+              "status": "review"
+            },
+            "date": {
+              "value": null,
+              "status": "missing"
+            },
+            "total": {
+              "value": null,
+              "status": "missing"
+            }
+          },
+          "all_correct": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+name: DOCWISE checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+      - run: pip install -r requirements.txt pytest httpx
+      - run: python -m pytest -q
+      - run: node --check scripts/train_real.mjs
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: Browser over actual HTTP
+        run: |
+          python -m uvicorn docwise.api:app --host 127.0.0.1 --port 8765 --no-access-log &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8765/api/status && break; sleep 1; done
+          python -m scripts.browser_smoke
+  neural-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt pytest httpx
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: OPENBLAS_NUM_THREADS=1 python -m pytest -q tests/test_v2.py

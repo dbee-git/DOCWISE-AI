@@ -1,0 +1,31 @@
+name: Opt-in SROIE transformer research
+on:
+  workflow_dispatch:
+    inputs:
+      epochs:
+        description: Training epochs (CPU, may take substantial time)
+        type: choice
+        options: ['1', '3']
+        default: '3'
+permissions:
+  contents: read
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-research.txt
+      - run: python -m scripts.fetch_metadata
+      - run: python -m scripts.prepare_sroie --metadata-dir data/sroie-metadata --revision 77c4c11490e3c4179ee22f86611569c71c04b5f9 --out data/sroie
+      - run: python -m scripts.train_transformer --data data/sroie --revision 12040accade4e8a0f71eabdb258fecc2e7e948be --out models/sroie-distilbert --epochs '${{ inputs.epochs }}' --batch 8 --device cpu
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sroie-aggregate-report
+          path: models/sroie-distilbert/evaluation.json
+          if-no-files-found: error

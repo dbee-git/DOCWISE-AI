@@ -1,0 +1,6 @@
+-r requirements.txt
+torch>=2.5,<3
+transformers>=4.48,<5
+datasets>=3.2,<5
+huggingface-hub>=0.28,<1
+safetensors>=0.4,<1

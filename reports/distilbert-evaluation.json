@@ -1,0 +1,211 @@
+{
+  "model": "distilbert/distilbert-base-uncased",
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "scope": "annotated transcript",
+  "label_policy": "independent field BIO heads; masked unresolved fields",
+  "audit": {
+    "unique_texts": 985,
+    "cross_split_groups": 70
+  },
+  "training_positive_documents": {
+    "company": 454,
+    "address": 42,
+    "date": 374,
+    "total": 150
+  },
+  "split_hashes": {
+    "train": "cd7f20f611cfae93a421f0ab3bd44f06f3ef74e2758468dbbb934e29146cf8e5",
+    "validation": "8e95b3846da217e12c57aed4656168331249fda3334eab32ae2deb1507771b1c",
+    "test": "31fa33f0e0aaf37b07701dfb3bc306845de004a812e33cb70348babfecb9acb7"
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.16911523909691503,
+      "validation_f1": 0.4365853658536586,
+      "threshold": 0.8
+    },
+    {
+      "epoch": 2,
+      "loss": 0.0349649320849601,
+      "validation_f1": 0.5959183673469388,
+      "threshold": 0.8
+    },
+    {
+      "epoch": 3,
+      "loss": 0.016050668167607748,
+      "validation_f1": 0.5902335456475585,
+      "threshold": 0.8
+    }
+  ],
+  "baseline": {
+    "documents": 361,
+    "micro": {
+      "correct": 686,
+      "predicted": 861,
+      "expected": 1444,
+      "exact": 686,
+      "ambiguous": 85,
+      "precision": 0.7967479674796748,
+      "recall": 0.47506925207756234,
+      "f1": 0.595227765726681
+    },
+    "per_field": {
+      "company": {
+        "correct": 215,
+        "predicted": 361,
+        "expected": 361,
+        "exact": 215,
+        "ambiguous": 0,
+        "precision": 0.5955678670360111,
+        "recall": 0.5955678670360111,
+        "f1": 0.5955678670360111
+      },
+      "address": {
+        "correct": 0,
+        "predicted": 0,
+        "expected": 361,
+        "exact": 0,
+        "ambiguous": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      "date": {
+        "correct": 303,
+        "predicted": 305,
+        "expected": 361,
+        "exact": 303,
+        "ambiguous": 6,
+        "precision": 0.9934426229508196,
+        "recall": 0.8393351800554016,
+        "f1": 0.9099099099099099
+      },
+      "total": {
+        "correct": 168,
+        "predicted": 195,
+        "expected": 361,
+        "exact": 168,
+        "ambiguous": 79,
+        "precision": 0.8615384615384616,
+        "recall": 0.46537396121883656,
+        "f1": 0.60431654676259
+      }
+    },
+    "all_fields_exact": 0.0
+  },
+  "transformer": {
+    "documents": 361,
+    "micro": {
+      "correct": 797,
+      "predicted": 1013,
+      "expected": 1444,
+      "exact": 797,
+      "ambiguous": 44,
+      "precision": 0.786771964461994,
+      "recall": 0.5519390581717452,
+      "f1": 0.6487586487586487
+    },
+    "per_field": {
+      "company": {
+        "correct": 295,
+        "predicted": 338,
+        "expected": 361,
+        "exact": 295,
+        "ambiguous": 9,
+        "precision": 0.8727810650887574,
+        "recall": 0.817174515235457,
+        "f1": 0.844062947067239
+      },
+      "address": {
+        "correct": 8,
+        "predicted": 152,
+        "expected": 361,
+        "exact": 8,
+        "ambiguous": 2,
+        "precision": 0.05263157894736842,
+        "recall": 0.0221606648199446,
+        "f1": 0.03118908382066277
+      },
+      "date": {
+        "correct": 294,
+        "predicted": 296,
+        "expected": 361,
+        "exact": 294,
+        "ambiguous": 6,
+        "precision": 0.9932432432432432,
+        "recall": 0.814404432132964,
+        "f1": 0.8949771689497718
+      },
+      "total": {
+        "correct": 200,
+        "predicted": 227,
+        "expected": 361,
+        "exact": 200,
+        "ambiguous": 27,
+        "precision": 0.8810572687224669,
+        "recall": 0.554016620498615,
+        "f1": 0.6802721088435374
+      }
+    },
+    "all_fields_exact": 0.013850415512465374
+  },
+  "training_seconds": 88.69,
+  "dataset_manifest": {
+    "dataset": "jsdnrs/ICDAR2019-SROIE",
+    "source": "GitHub metadata",
+    "revision": "77c4c11490e3c4179ee22f86611569c71c04b5f9",
+    "mode": "annotated transcript",
+    "label_policy": "partial BIO; unknown fields masked",
+    "validation_policy": "20% vendor keys sorted by deterministic FNV hash; official test preserved",
+    "audit": {
+      "unique_texts": 985,
+      "cross_split_groups": 70
+    },
+    "splits": {
+      "train": {
+        "raw": 477,
+        "kept": 477,
+        "issues": {
+          "address: missing alignment": 435,
+          "total: multiple alignments": 323,
+          "date: multiple alignments": 95,
+          "date: missing alignment": 8,
+          "company: missing alignment": 15,
+          "total: missing alignment": 4,
+          "company: multiple alignments": 8
+        },
+        "sha256": "cd7f20f611cfae93a421f0ab3bd44f06f3ef74e2758468dbbb934e29146cf8e5"
+      },
+      "validation": {
+        "raw": 149,
+        "kept": 149,
+        "issues": {
+          "address: missing alignment": 144,
+          "total: multiple alignments": 125,
+          "company: missing alignment": 2,
+          "date: multiple alignments": 29,
+          "company: multiple alignments": 6,
+          "date: missing alignment": 1,
+          "address: missing gold value": 1,
+          "total: missing gold value": 1
+        },
+        "sha256": "8e95b3846da217e12c57aed4656168331249fda3334eab32ae2deb1507771b1c"
+      },
+      "test": {
+        "raw": 361,
+        "kept": 361,
+        "issues": {
+          "company: multiple alignments": 5,
+          "total: multiple alignments": 258,
+          "address: missing alignment": 344,
+          "date: multiple alignments": 62,
+          "company: missing alignment": 13,
+          "date: missing alignment": 12,
+          "total: missing alignment": 3
+        },
+        "sha256": "31fa33f0e0aaf37b07701dfb3bc306845de004a812e33cb70348babfecb9acb7"
+      }
+    }
+  }
+}

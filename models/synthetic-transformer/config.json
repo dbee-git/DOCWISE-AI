@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "architecture": "2-layer word feature transformer",
+  "fields": [
+    "company",
+    "address",
+    "date",
+    "total"
+  ],
+  "threshold": 0.35,
+  "training": "synthetic receipts only",
+  "parameters": 143052
+}

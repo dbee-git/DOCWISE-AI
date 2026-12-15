@@ -1,0 +1,51 @@
+/* Reproduce the SROIE transcript experiment with local GitHub metadata files.
+   Node 20+; no packages. Source revision and blob hashes must be verified by fetch script.
+   Independent field heads, masked labels, online multinomial SGD, int8 weights.
+   No receipt text, per-document predictions or sensitive data exported. */
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+const [metadataDir,outDir='models/real-hashed-reproduced',reportFile='reports/sroie-hashed-reproduced.json']=process.argv.slice(2);
+if(!metadataDir)throw Error('Usage: node scripts/train_real.mjs METADATA_DIR [MODEL_DIR] [REPORT]');
+const sha='77c4c11490e3c4179ee22f86611569c71c04b5f9',repo='jsdnrs/ICDAR2019-SROIE';
+const blobs=['a500bedfda808df55e454059dcf76fd6550df48c','51acd866b34df01de9cad62ef843843f44cbb4f9'];
+const rs=['train','test'].map((split,i)=>{let b=fs.readFileSync(path.join(metadataDir,split,'metadata.jsonl'));let h=crypto.createHash('sha1').update('blob '+b.length+'\0').update(b).digest('hex');if(h!==blobs[i])throw Error('Source blob mismatch: '+split+' '+h);return {result:{content:b.toString('utf8'),sha:h}}});
+const fields=['company','address','date','total'],D=256,epochs=8,lr=.04;
+const hash=s=>{let h=2166136261;for(const c of s){h=Math.imul(h^c.codePointAt(0),16777619)>>>0}return h};
+const canon=s=>String(s??'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+const norm=(f,v)=>{if(v==null)return null;let s=String(v).normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');return f==='total'?s.replace(/^(?:rm|myr|usd|inr|rs\.?|[$₹])\s*/,'').replace(/,/g,''):s};
+const dateRe=/\b(?:\d{4}[-/.]\d{1,2}[-/.]\d{1,2}|\d{1,2}[-/.]\d{1,2}[-/.]\d{2,4})\b/;
+const amountRe=/(?<![\d.])\d[\d,]*\.\d{2}(?!\d)/g;
+const totalRe=/^(?:grand\s+total|amount\s+due|total\s+payable|net\s+total|total(?:\s+amount)?|balance\s+due)\b/i;
+function shape(s){return s.replace(/[0-9]/g,'d').replace(/[A-Z]/g,'A').replace(/[a-z]/g,'a').replace(/([aAd])\1+/g,'$1')}
+function features(w,i){const t=w[i].text.toLowerCase(),g=w[i].line,sh=shape(w[i].text),l=w.length,prev=i?w[i-1]:null,next=i+1<l?w[i+1]:null;
+let f=['bias','t:'+t,'s:'+sh,'p:'+t.slice(0,3),'e:'+t.slice(-3),'len:'+Math.min(t.length,15),'line:'+Math.min(g,8),'relative:'+Math.min(9,Math.floor(i*10/l)),'first:'+(prev?.line!==g),'last:'+(next?.line!==g),'digit:'+(/[0-9]/.test(t)),'upper:'+(/[A-Z]/.test(w[i].text)&&!/[a-z]/.test(w[i].text))];
+for(const j of [-2,-1,1,2]){const v=w[i+j];if(v)f.push(j+'t:'+v.text.toLowerCase(),j+'s:'+shape(v.text),j+'line:'+(v.line===g))}return f.map(x=>hash(x)%D)}
+function convert(d){let w=d.words.flatMap((s,i)=>s.trim().split(/\s+/).filter(Boolean).map(text=>({text,line:i+1}))),tok=w.map(x=>canon(x.text)),y=w.map(()=>[0,0,0,0]),known=[false,false,false,false],used=new Set();
+for(let k=0;k<4;k++){let goal=canon(d.entities[fields[k]]);if(!goal)continue;let hits=[];for(let i=0;i<tok.length;i++){if(!tok[i])continue;let s='';for(let j=i;j<Math.min(i+100,tok.length);j++){s+=tok[j];if(s===goal&&tok[j]){hits.push([i,j+1]);break}if(!goal.startsWith(s))break}}
+if(hits.length!==1)continue;let [a,b]=hits[0];if(Array.from({length:b-a},(_,j)=>j+a).some(j=>used.has(j)))continue;known[k]=true;for(let j=a;j<b;j++){y[j][k]=j===a?1:2;used.add(j)}}return {id:d.key,group:canon(d.entities.company)||d.key,w,y,known,entities:d.entities,x:w.map((_,i)=>features(w,i))}}
+const source=rs.map(r=>r.result.content.trim().split('\n').map(JSON.parse).map(convert));
+const groups=[...new Set(source[0].map(r=>r.group))].sort((a,b)=>hash('docwise-v2:'+a)-hash('docwise-v2:'+b)||a.localeCompare(b));const valGroups=new Set(groups.slice(0,Math.max(1,Math.floor(groups.length/5))));
+const train=source[0].filter(r=>!valGroups.has(r.group)),val=source[0].filter(r=>valGroups.has(r.group)),test=source[1];
+const sets=[train,val,test].map(x=>new Set(x.map(r=>r.w.map(w=>w.text.toLowerCase()).join(' '))));for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)if([...sets[i]].some(s=>sets[j].has(s)))throw Error('Cross split duplicate');
+const W=new Float64Array(12*D);
+function prob(w,x,k){let z=[0,0,0];for(let c=0;c<3;c++)for(let a of x)z[c]+=w[(k*3+c)*D+a];let m=Math.max(...z);z=z.map(v=>Math.exp(v-m));let s=z[0]+z[1]+z[2];return z.map(v=>v/s)}
+function resolve(f,candidates,near=false){if(!candidates.length)return null;candidates.sort((a,b)=>b.s-a.s);let best=candidates[0];if(near&&candidates.length>1&&best.s-candidates[1].s<.07&&norm(f,best.v)!==norm(f,candidates[1].v))return null;let tied=candidates.filter(c=>Math.abs(c.s-best.s)<1e-7);return new Set(tied.map(c=>norm(f,c.v))).size>1?null:best.v}
+function predict(r,w,threshold){let out={};for(let k=0;k<4;k++){let f=fields[k],candidates=[],run=[],scores=[];
+function flush(){if(run.length){let s=scores.reduce((a,b)=>a+b,0)/scores.length;if(s>=threshold){let v=run.map(i=>r.w[i].text).join(' ');if(f==='date'&&!(new RegExp('^(?:'+dateRe.source+')$')).test(v)){}else if(f==='total'){let m=[...v.matchAll(amountRe)];if(m.length===1)candidates.push({v:m[0][0],s:Math.round(s*1e6)/1e6})}else candidates.push({v,s:Math.round(s*1e6)/1e6})}}run=[];scores=[]}
+for(let i=0;i<r.x.length;i++){let p=prob(w,r.x[i],k),t=p.indexOf(Math.max(...p));if(t===0){flush();continue}if(t===1)flush();run.push(i);scores.push(p[t])}flush();out[f]=resolve(f,candidates,true)}return out}
+function rules(r){let lines=[];for(let w of r.w){if(!lines.length||lines.at(-1).line!==w.line)lines.push({line:w.line,words:[]});lines.at(-1).words.push(w.text)}let a=Object.fromEntries(fields.map(f=>[f,[]]));
+for(let j=0;j<lines.length;j++){let t=lines[j].words.join(' ');for(let [f,p] of [['company',/^(?:company|merchant|seller|vendor)\s*[:#]\s*(.+)$/i],['address',/^(?:address|seller address|merchant address)\s*[:#]\s*(.+)$/i]]){let m=t.match(p);if(m)a[f].push({v:m[1],s:3})}
+if(j<3&&/[A-Za-z]{2,}/.test(t)&&!/^(?:tax\s+)?(?:invoice|receipt|bill|date|address|tel|phone|total|cash|thank|www\.|https?:\/\/)\b/i.test(t)&&!t.includes(':')&&!a.company.length)a.company.push({v:t,s:1});
+let d=t.match(dateRe);if(d&&!/\b(?:due|expiry|delivery|expiration)\b/i.test(t))a.date.push({v:d[0],s:/^(?:invoice\s+date|receipt\s+date|date)\b/i.test(t)?3:1});
+let m=t.match(totalRe);if(m&&!/\b(?:tax|items|qty|quantity|discount|saving|rounding)\b/i.test(t.slice(m[0].length))){let matches=[...t.slice(m[0].length).matchAll(amountRe)];if(!matches.length&&j+1<lines.length){let s=lines[j+1].words.join(' ');if(/^(?:RM|USD|INR|MYR|Rs\.?|[$₹])?\s*\d[\d,]*\.\d{2}$/i.test(s))matches=[...s.matchAll(amountRe)]}if(matches.length===1)a.total.push({v:matches[0][0],s:/^(?:grand|amount|net|balance|total\s+payable)/i.test(t)?3:2})}}return Object.fromEntries(fields.map(f=>[f,resolve(f,a[f])]))}
+function metrics(rows,fn){let counts=Object.fromEntries(fields.map(f=>[f,{correct:0,predicted:0,expected:0,exact:0}])),whole=0;for(const r of rows){let o=fn(r),all=true;for(const f of fields){let p=norm(f,o[f]),g=norm(f,r.entities[f]||null),c=counts[f];c.correct+=+(p!==null&&p===g);c.predicted+=+(p!==null);c.expected+=+(g!==null);c.exact+=+(p===g);all=all&&p===g}whole+=+all}let enrich=c=>({...c,precision:c.correct/Math.max(1,c.predicted),recall:c.correct/Math.max(1,c.expected),f1:2*c.correct/Math.max(1,c.predicted+c.expected)});let micro={correct:0,predicted:0,expected:0,exact:0};for(let c of Object.values(counts))for(let k of Object.keys(micro))micro[k]+=c[k];return {documents:rows.length,micro:enrich(micro),per_field:Object.fromEntries(fields.map(f=>[f,enrich(counts[f])])),all_fields_exact:whole/Math.max(1,rows.length)}}
+function quant(w){let max=0;for(let v of w)max=Math.max(max,Math.abs(v));let scale=max/127||1;let q=Int8Array.from(w,v=>Math.max(-127,Math.min(127,Math.round(v/scale))));return {q,scale,weights:Float64Array.from(q,v=>v*scale)}}
+let seed=17;function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+let best=null,history=[],order=train.map((_,i)=>i);
+for(let e=0;e<epochs;e++){for(let i=order.length-1;i>0;i--){let j=Math.floor(rand()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+for(let ri of order){let r=train[ri];for(let i=0;i<r.x.length;i++)for(let k=0;k<4;k++)if(r.known[k]){let target=r.y[i][k],p=prob(W,r.x[i],k),step=lr/(1+.15*e)*(target===0?.25:1);for(let c=0;c<3;c++){let delta=step*((c===target?1:0)-p[c]);for(let a of r.x[i])W[(k*3+c)*D+a]+=delta}}}
+let q=quant(W),choice=null;for(let t of [.35,.5,.65,.8]){let m=metrics(val,r=>predict(r,q.weights,t)),f=m.micro.f1;if(!choice||f>choice.f||f===choice.f&&t>choice.t)choice={f,t}}history.push({epoch:e+1,validation_f1:choice.f,threshold:choice.t});if(!best||choice.f>best.f)best={...choice,...q,epoch:e+1};console.log(history.at(-1))}
+let trainGroups=new Set(train.map(r=>r.group)),unseen=test.filter(r=>!trainGroups.has(r.group));let checksum=2166136261;for(const x of best.q)checksum=Math.imul(checksum^(x&255),16777619)>>>0;
+const report={scope:'SROIE annotated transcripts only, not OCR; JS reference implementation',source:{repo,sha,blobs:rs.map(r=>r.result.sha)},counts:{train:train.length,validation:val.length,test:test.length,unseen_test:unseen.length},training_supervision:Object.fromEntries(fields.map((f,k)=>[f,train.filter(r=>r.known[k]).length])),history,selected_epoch:best.epoch,threshold:best.t,baseline:metrics(test,rules),model:metrics(test,r=>predict(r,best.weights,best.t)),unseen_vendor_model:metrics(unseen,r=>predict(r,best.weights,best.t)),unseen_vendor_baseline:metrics(unseen,rules),checkpoint:{buckets:D,scale:best.scale,checksum}};
+fs.mkdirSync(outDir,{recursive:true});fs.writeFileSync(path.join(outDir,'weights.bin'),Buffer.from(best.q.buffer));fs.writeFileSync(path.join(outDir,'config.json'),JSON.stringify({format:1,buckets:D,scale:best.scale,checksum_fnv1a:checksum,threshold:best.t,training:'SROIE annotated transcripts; '+train.length+' official train documents, vendor-group validation '+val.length,source_revision:sha,selected_epoch:best.epoch,fields},null,2));fs.mkdirSync(path.dirname(reportFile),{recursive:true});fs.writeFileSync(reportFile,JSON.stringify(report,null,2));console.log('Official held-out test F1',report.model.micro.f1,'baseline',report.baseline.micro.f1,'unseen vendor',report.unseen_vendor_model.micro.f1,'checkpoint checksum',checksum);

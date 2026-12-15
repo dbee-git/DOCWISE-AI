@@ -1,0 +1,11 @@
+RECEIPT
+Merchant: Example Market
+Address: 42 Example Road
+Date: 14/12/2026
+Receipt No 10425
+Item Qty Price
+Notebook 2 80.00
+Tax 8.00
+Grand Total 88.00
+Paid by card
+Thank you
