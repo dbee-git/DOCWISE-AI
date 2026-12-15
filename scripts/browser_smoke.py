@@ -1,7 +1,7 @@
 """Run with app listening on localhost; use CHROMIUM_PATH for system Chromium."""
 import os,json
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH'),args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1080},accept_downloads=True);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
     if os.getenv('DOCWISE_IN_PROCESS'):
@@ -27,7 +27,7 @@ with sync_playwright() as p:
     with page.expect_download() as d:page.get_by_role('button',name='Export CSV').click()
     assert '90.00' in Path(d.value.path()).read_text();page.get_by_label('total extracted value').fill('88.00');page.get_by_role('checkbox',name='Reviewed (including blank if absent)').last.check()
     page.screenshot(path='reports/workspace.png',full_page=True);
-    page.locator('#engine').select_option('hybrid');page.get_by_role('button',name='Try a sample receipt').click();page.wait_for_function("document.getElementById('filename').textContent.includes(' · hybrid')");assert page.get_by_label('total extracted value').input_value()=='88.00'
-    page.locator('#engine').select_option('rules');page.locator('.paste summary').click();page.locator('#pasteText').fill('Merchant: Paste Shop\nAddress: 1 Example Lane\nDate: 14/12/2026\nGrand Total 33.00');page.get_by_role('button',name='Extract pasted text').click();page.wait_for_function("document.getElementById('filename').textContent.includes('pasted-receipt.txt')");assert page.get_by_label('company extracted value').input_value()=='Paste Shop';assert page.get_by_label('total extracted value').input_value()=='33.00';page.get_by_role('button',name='Locate: 33.00').click();assert page.locator('#sourceText mark').count()>0
+    page.locator('#engine').select_option('hybrid');page.get_by_role('button',name='Try a sample receipt').click();expect(page.locator('#filename')).to_contain_text(' · hybrid');assert page.get_by_label('total extracted value').input_value()=='88.00'
+    page.locator('#engine').select_option('rules');page.locator('.paste summary').click();page.locator('#pasteText').fill('Merchant: Paste Shop\nAddress: 1 Example Lane\nDate: 14/12/2026\nGrand Total 33.00');page.get_by_role('button',name='Extract pasted text').click();expect(page.locator('#filename')).to_contain_text('pasted-receipt.txt');assert page.get_by_label('company extracted value').input_value()=='Paste Shop';assert page.get_by_label('total extracted value').input_value()=='33.00';page.get_by_role('button',name='Locate: 33.00').click();assert page.locator('#sourceText mark').count()>0
     page.set_viewport_size({'width':390,'height':844});assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth');page.get_by_role('button',name='Clear',exact=True).click();assert page.get_by_role('button',name='Export JSON').is_disabled();assert not errors,errors;b.close()
 print('Browser smoke passed: sample, evidence, review gating, correction, JSON/CSV downloads, selected engine, pasted text, mobile, clear.')
