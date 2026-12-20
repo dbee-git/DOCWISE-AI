@@ -30,7 +30,7 @@ EXPOSE 8765
 HEALTHCHECK --interval=15s --timeout=5s --start-period=30s \
 CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/status', timeout=3)"
 
-CMD ["python","-m","uvicorn","docwise.api:app","--host","0.0.0.0","--port","8765","--no-access-log"]
+CMD ["sh", "-c", "if [ \"$DOCWISE_DEMO\" = \"1\" ] || [ -n \"$RENDER_EXTERNAL_HOSTNAME\" ]; then APP=docwise.demo:app; else APP=docwise.api:app; fi; exec python -m uvicorn $APP --host 0.0.0.0 --port ${PORT:-8765} --no-access-log"]
 
 
 FROM runtime AS transformer
