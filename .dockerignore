@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+venv
+**/__pycache__
+*.pyc
+.env
+.env.*
+.DS_Store
+tests
+scripts/*
+!scripts/compare_hybrid.py
+data
+models/sroie-distilbert-*
