@@ -16,6 +16,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY docwise/ docwise/
 COPY scripts/compare_hybrid.py scripts/
 COPY static/ static/
+COPY models/address.json models/
 COPY models/synthetic-linear.json models/
 COPY models/real-hashed/ models/real-hashed/
 COPY reports/*.json reports/

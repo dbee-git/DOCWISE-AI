@@ -1,0 +1,84 @@
+{
+  "positive_training_docs": 475,
+  "validation": {
+    "-2": {
+      "n": 149,
+      "predicted": 106,
+      "exact": 1,
+      "field_f1": 0.007874015748031496,
+      "token_f1": 0.41637426900584795,
+      "token_precision": 0.8018018018018018
+    },
+    "-1": {
+      "n": 149,
+      "predicted": 140,
+      "exact": 1,
+      "field_f1": 0.006944444444444444,
+      "token_f1": 0.5445366029570862,
+      "token_precision": 0.8638443935926774
+    },
+    "0": {
+      "n": 149,
+      "predicted": 99,
+      "exact": 2,
+      "field_f1": 0.016194331983805668,
+      "token_f1": 0.5149514563106796,
+      "token_precision": 0.9807692307692307
+    },
+    "1": {
+      "n": 149,
+      "predicted": 92,
+      "exact": 1,
+      "field_f1": 0.008333333333333333,
+      "token_f1": 0.4355300859598854,
+      "token_precision": 0.9779411764705882
+    },
+    "2": {
+      "n": 149,
+      "predicted": 89,
+      "exact": 1,
+      "field_f1": 0.008438818565400843,
+      "token_f1": 0.4081803005008347,
+      "token_precision": 0.9839034205231388
+    }
+  },
+  "cut": -1,
+  "test": {
+    "rules": {
+      "n": 361,
+      "predicted": 0,
+      "exact": 0,
+      "field_f1": 0.0,
+      "token_f1": 0.0,
+      "token_precision": 0.0
+    },
+    "lines": {
+      "n": 361,
+      "predicted": 317,
+      "exact": 6,
+      "field_f1": 0.017699115044247787,
+      "token_f1": 0.6369822485207101,
+      "token_precision": 0.9185153583617748
+    },
+    "missing_reference_tokens": 337
+  },
+  "unseen": {
+    "rules": {
+      "n": 98,
+      "predicted": 0,
+      "exact": 0,
+      "field_f1": 0.0,
+      "token_f1": 0.0,
+      "token_precision": 0.0
+    },
+    "lines": {
+      "n": 98,
+      "predicted": 83,
+      "exact": 0,
+      "field_f1": 0.0,
+      "token_f1": 0.6608600979858464,
+      "token_precision": 0.9381761978361669
+    },
+    "missing_reference_tokens": 94
+  }
+}

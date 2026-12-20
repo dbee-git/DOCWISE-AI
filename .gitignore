@@ -14,3 +14,4 @@ models/*
 !models/synthetic-transformer/
 !models/synthetic-transformer/config.json
 !models/synthetic-transformer/weights.npz
+!models/address.json
