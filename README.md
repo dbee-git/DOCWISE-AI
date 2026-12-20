@@ -1,10 +1,66 @@
-# DOCWISE AI — Intelligent Document Processing & NLP
+# DOCWISE AI
 
-A local-first receipt understanding and review workspace. Upload PDF, scanned PDF, image or text, extract merchant, address, transaction date and total, inspect evidence, correct fields, and export reviewed JSON or CSV. No paid API, authentication token, or cloud service is required for the included demo.
+[**Try the receipt demo**](https://docwise-ai.onrender.com) · [Model evaluation](reports/distilbert-evaluation.json) · [API benchmarks](reports/api-benchmark.json) · [CI runs](https://github.com/dbee-git/DOCWISE-AI/actions)
+
+Extract merchant, address, date and total from a receipt. Click a field to inspect its source, correct the result and export reviewed JSON or CSV.
+
+**Try it in a minute.** Open the demo, select **Hybrid**, then choose **Try a sample receipt**. Inspect the evidence and approve all four fields to enable export. The hosted demo uses a bundled sample. Run locally for your own PDFs, images, pasted text and optional DistilBERT inference.
 
 ![DOCWISE review workspace](reports/workspace.png)
 
-**Release v3.0:** local document review, supervised real-data NER, locally fine-tuned DistilBERT, conservative rules/transformer fusion, pasted text, and reproducible research. The owner ran pretrained fine-tuning and browser inference on an Apple Silicon Mac on 15 December 2026. The aggregate report is included; the large local checkpoint is not bundled. This is a research prototype, not an unattended accounting or production OCR product.
+## Run locally with Docker
+
+```bash
+git clone https://github.com/dbee-git/DOCWISE-AI.git
+cd DOCWISE-AI
+docker compose up --build -d --wait
+curl -fsS http://localhost:8767/api/status
+```
+
+Open [the local workspace](http://localhost:8767). Stop it with `docker compose down`. For the optional CPU transformer, set `DOCWISE_MODEL_PATH` to the absolute path of your local checkpoint directory and run `docker compose -f compose.yaml -f compose.transformer.yaml up --build -d --wait`. The weights stay outside Git.
+
+## What the experiments show
+
+Fine-tuned DistilBERT achieved **64.88% overall field F1** against **59.52% for rules** on 361 SROIE receipt transcripts. The gain of 5.36 percentage points hides a weakness. DistilBERT scored only **3.12% F1 on complete addresses**. These experiments use annotated transcripts and do not measure OCR quality.
+
+### Can a reviewer recover missing address lines?
+
+In 337 of 361 test receipts, the full transcript lacked at least one reference address token or one required repetition after case folding and splitting on punctuation. This diagnostic includes formatting differences. It helps explain why copying text can miss parts of the reference.
+
+A logistic classifier scores the first 16 lines using position, street and postal patterns, and neighboring lines. Substring matching supplied weak positive labels on 475 of 477 training receipts. We selected the threshold by token F1 on 149 validation receipts grouped by vendor.
+
+| Evaluation set | Candidates | Exact addresses | Field F1 | Token precision | Token F1 |
+|---|---:|---:|---:|---:|---:|
+| All test receipts | 317/361 | 6 | 1.77% | 91.85% | 63.70% |
+| Vendor absent from training and validation | 83/98 | 0 | 0.00% | 93.82% | 66.09% |
+
+Token scores count overlapping alphanumeric tokens with repetitions across receipts, ignoring order within each receipt. Vendor groups use normalized company names. The unseen subset is part of the existing test set. These results measure the candidate generator alone.
+
+The classifier scored below DistilBERT on complete addresses. The local app offers **Review partial address** only when the original address is missing and there are no alternatives. The reviewer can inspect the source, edit the suggestion or leave the field blank. The suggestion never replaces a prediction automatically.
+
+[Study results](reports/address.json) · [Training and evaluation](scripts/address_study.py) · [Inference](docwise/address.py)
+
+To reproduce in a development environment with the project dependencies installed, run the following from the repository root. Training rewrites the classifier and study report.
+
+```bash
+python -m pip install scikit-learn
+python -m scripts.fetch_metadata
+python -m scripts.prepare_sroie --metadata-dir data/sroie-metadata --revision 77c4c11490e3c4179ee22f86611569c71c04b5f9
+OPENBLAS_NUM_THREADS=1 python -m scripts.address_study
+```
+
+### Local API latency
+
+| Engine | Median | p95 |
+|---|---:|---:|
+| Rules | 15.46 ms | 16.96 ms |
+| Linear | 16.24 ms | 18.02 ms |
+| Hybrid | 16.55 ms | 18.60 ms |
+| Real hashed | 20.84 ms | 23.65 ms |
+| DistilBERT | 55.13 ms | 62.75 ms |
+| DistilBERT + rules | 54.81 ms | 72.66 ms |
+
+All 300 measured requests completed in the original local benchmark. Each engine received three warmups and 50 sequential requests using the same PDF, including curl startup. These timings predate address suggestions. They measure neither extraction accuracy nor concurrent load.
 
 ## Quick start (macOS)
 

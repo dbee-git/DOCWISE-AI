@@ -10,6 +10,7 @@ from .extraction import baseline
 from .fusion import combine
 from .linear import Linear
 from .real_hashed import RealHashed
+from .address import suggest
 from scripts.compare_hybrid import hybrid
 ROOT=Path(__file__).resolve().parents[1]
 app=FastAPI(title='DOCWISE AI',version='3.0.0')
@@ -55,6 +56,7 @@ def extract(file:UploadFile=File(...),engine:str=Form('rules'),force_ocr:bool=Fo
     try:
         data=file.file.read(MAX_BYTES+1);start=time.perf_counter();pages=parse(data,file.filename or '',force_ocr);words=flatten(pages)
         model={'rules':baseline,'linear':linear.extract,'hybrid':lambda w:hybrid(w,linear,hybrid_policy),'transformer':transformer.extract if transformer else None,'transformer-rules':lambda w:combine(baseline(w),transformer.extract(w)),'neural':neural.extract if neural else None,'real-hashed':real_hashed.extract}[engine];fields=model(words)
+        suggest(words, fields)
         return dict(engine=engine,filename=Path(file.filename or 'document').name,fields=fields,pages=[p.public() for p in pages],word_count=len(words),elapsed_ms=round((time.perf_counter()-start)*1000),warnings=['Review every extracted field. Model scores are not calibrated probabilities of correctness.']+(['The selected learned component is trained on synthetic receipts only.'] if engine in ('linear','hybrid','neural') else [])+(['SROIE research classifier: weak address results and limited unseen-vendor generalization; not validated on real OCR.'] if engine=='real-hashed' else [])+(['Exploratory transformer/rules fusion; disagreements require review. No independent fusion benchmark yet.'] if engine=='transformer-rules' else [])+(['No readable text found.'] if not words else []))
     except ValueError as e:raise HTTPException(422,str(e)) from e
     finally:file.file.close();lock.release()
