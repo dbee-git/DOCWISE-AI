@@ -46,3 +46,29 @@ jobs:
       - name: Cleanup
         if: always()
         run: docker compose down
+
+  transformer-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Transformer image
+        run: docker build --target transformer -t docwise-transformer:test .
+
+      - name: Verify ML dependencies
+        run: |
+          docker run --rm docwise-transformer:test python -c "
+          import torch
+          import transformers
+          from docwise.transformer import Transformer
+          print('PyTorch:', torch.__version__)
+          print('Transformers:', transformers.__version__)
+          assert torch.version.cuda is None
+          print('CPU inference dependencies verified')
+          "
+
+      - name: Report image size
+        run: docker images docwise-transformer:test

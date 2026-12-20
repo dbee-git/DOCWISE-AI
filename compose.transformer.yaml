@@ -1,0 +1,15 @@
+services:
+  docwise:
+    build:
+      context: .
+      target: transformer
+    image: docwise-transformer:local
+    environment:
+      DOCWISE_TRANSFORMER: /models/distilbert
+    volumes:
+      - type: bind
+        source: ${DOCWISE_MODEL_PATH:?Set DOCWISE_MODEL_PATH}
+        target: /models/distilbert
+        read_only: true
+        bind:
+          create_host_path: false

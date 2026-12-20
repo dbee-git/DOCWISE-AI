@@ -1,0 +1,103 @@
+{
+  "method": "Sequential localhost requests including curl startup",
+  "sample": "samples/example.pdf",
+  "warmups_per_engine": 3,
+  "results": {
+    "rules": {
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "average_ms": 15.39,
+      "p50_ms": 15.46,
+      "p95_ms": 16.96,
+      "min_ms": 14.03,
+      "max_ms": 18.26,
+      "last_extracted_fields": {
+        "company": "Example Market",
+        "address": "42 Example Road",
+        "date": "14/12/2026",
+        "total": "88.00"
+      }
+    },
+    "linear": {
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "average_ms": 16.13,
+      "p50_ms": 16.24,
+      "p95_ms": 18.02,
+      "min_ms": 14.45,
+      "max_ms": 18.29,
+      "last_extracted_fields": {
+        "company": "Example Market",
+        "address": "42 Example Road",
+        "date": "14/12/2026",
+        "total": "88.00"
+      }
+    },
+    "hybrid": {
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "average_ms": 16.74,
+      "p50_ms": 16.55,
+      "p95_ms": 18.6,
+      "min_ms": 14.77,
+      "max_ms": 18.97,
+      "last_extracted_fields": {
+        "company": "Example Market",
+        "address": "42 Example Road",
+        "date": "14/12/2026",
+        "total": "88.00"
+      }
+    },
+    "real-hashed": {
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "average_ms": 20.39,
+      "p50_ms": 20.84,
+      "p95_ms": 23.65,
+      "min_ms": 15.6,
+      "max_ms": 24.23,
+      "last_extracted_fields": {
+        "company": "DOCWISE / DEMO RECEIPT",
+        "address": "Example Market Address: 42",
+        "date": null,
+        "total": null
+      }
+    },
+    "transformer": {
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "average_ms": 55.47,
+      "p50_ms": 55.13,
+      "p95_ms": 62.75,
+      "min_ms": 44.52,
+      "max_ms": 75.78,
+      "last_extracted_fields": {
+        "company": null,
+        "address": null,
+        "date": "14/12/2026",
+        "total": "88.00"
+      }
+    },
+    "transformer-rules": {
+      "requests": 50,
+      "successful": 50,
+      "errors": 0,
+      "average_ms": 56.05,
+      "p50_ms": 54.81,
+      "p95_ms": 72.66,
+      "min_ms": 45.32,
+      "max_ms": 77.65,
+      "last_extracted_fields": {
+        "company": "Example Market",
+        "address": "42 Example Road",
+        "date": "14/12/2026",
+        "total": "88.00"
+      }
+    }
+  }
+}
