@@ -1,0 +1,48 @@
+name: Docker Integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  docker-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build and start container
+        run: docker compose up --build -d --wait --wait-timeout 120
+
+      - name: Verify API health
+        run: curl -fsS http://localhost:8767/api/status
+
+      - name: Test PDF and OCR extraction
+        run: |
+          set -eo pipefail
+          for pair in "pdf hybrid" "png rules"; do
+            read -r ext engine <<< "$pair"
+            curl -fsS http://localhost:8767/api/extract \
+              -F "file=@samples/example.$ext" \
+              -F "engine=$engine" |
+            jq -e '
+              .fields.company.value == "Example Market" and
+              .fields.address.value == "42 Example Road" and
+              .fields.date.value == "14/12/2026" and
+              .fields.total.value == "88.00"
+            '
+          done
+
+      - name: Show logs on failure
+        if: failure()
+        run: docker compose logs
+
+      - name: Cleanup
+        if: always()
+        run: docker compose down
