@@ -1,0 +1,9 @@
+services:
+  docwise:
+    build: .
+    ports:
+      - "127.0.0.1:8767:8765"
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
